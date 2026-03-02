@@ -1,0 +1,125 @@
+.booking-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 0;
+}
+.booking-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+.booking-list {
+  margin-bottom: 32px;
+}
+.booking-empty {
+  text-align: center;
+  color: #888;
+  font-size: 1.2rem;
+  margin: 48px 0;
+}
+.booking-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  padding: 18px 24px;
+  margin-bottom: 18px;
+}
+.booking-info {
+  display: flex;
+  align-items: center;
+}
+.booking-img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  border-radius: 8px;
+  margin-right: 18px;
+  background: #f7f7f7;
+}
+.booking-details {
+  display: flex;
+  flex-direction: column;
+}
+.booking-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #2a7b2e;
+  text-decoration: none;
+  cursor: pointer;
+  transition: text-decoration 0.2s;
+}
+.booking-name:hover {
+  text-decoration: underline;
+}
+.booking-article {
+  color: #aaa;
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+}
+.booking-price {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #2a7b2e;
+}
+.booking-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.booking-qty {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.booking-qty button {
+  width: 28px;
+  height: 28px;
+  font-size: 1.2rem;
+  border: none;
+  background: #eaeaea;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.booking-qty input {
+  width: 40px;
+  text-align: center;
+  font-size: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 2px 0;
+}
+.btn {
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  transition: background 0.2s;
+}
+.btn--confirm {
+  background: #2a7b2e;
+  color: #fff;
+}
+.btn--remove {
+  background: #e74c3c;
+  color: #fff;
+}
+.booking-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 32px;
+}
+.btn--remove-all {
+  background: #e74c3c;
+  color: #fff;
+  font-weight: 600;
+}
+.btn--confirm-all {
+  background: #2a7b2e;
+  color: #fff;
+  font-weight: 600;
+}

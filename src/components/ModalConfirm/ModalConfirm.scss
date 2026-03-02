@@ -1,0 +1,43 @@
+.modal-confirm__overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.25);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.modal-confirm__window {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.12);
+  padding: 32px 28px;
+  min-width: 320px;
+  max-width: 90vw;
+  text-align: center;
+}
+.modal-confirm__text {
+  font-size: 1.15rem;
+  margin-bottom: 24px;
+}
+.modal-confirm__actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+}
+.modal-confirm__btn {
+  padding: 8px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+.modal-confirm__btn--confirm {
+  background: #2a7b2e;
+  color: #fff;
+}
+.modal-confirm__btn--cancel {
+  background: #e74c3c;
+  color: #fff;
+}

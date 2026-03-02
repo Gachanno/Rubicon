@@ -1,0 +1,14 @@
+User-agent: *
+# Не индексировать административную панель и персональные страницы
+Disallow: /admin
+Disallow: /profile
+Disallow: /logout
+
+# Если поиск генерирует параметры, можно запретить индексирование с параметрами:
+# Disallow: /search?
+
+# Разрешаем остальное
+Allow: /
+
+# Ссылка на sitemap
+Sitemap: https://rubiconik.netlify.app/sitemap.xml
